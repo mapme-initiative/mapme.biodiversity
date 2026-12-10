@@ -128,7 +128,7 @@ resources as `sf` and `SpatRaster`-objects.
 library(mapme.biodiversity)
 mapme_options()
 #> $outdir
-#> [1] "/tmp/RtmpTw6ISJ/mapme-data"
+#> [1] "/tmp/Rtmpp5B3YQ/mapme-data"
 #> 
 #> $chunk_size
 #> [1] 1e+08
